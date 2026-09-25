@@ -1,0 +1,9 @@
+description: "hw-waveshare-p4-43: Waveshare ESP32-P4-WIFI6-Touch-LCD-4.3 board HAL for reticulous (battery, speaker-amp quiet line, ST7701 DSI init table; DSI display/touch/SD via spangap-lcd and spangap-core Kconfig, Wi-Fi and Bluetooth via ESP-Hosted on the ESP32-C6)."
+url: https://github.com/spangap/hw-waveshare-p4-43
+version: "0.1.0"
+license: "Apache-2.0"
+targets:
+  - esp32p4
+dependencies:
+  idf:
+    version: ">=5.5"
