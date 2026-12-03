@@ -4,8 +4,8 @@
  *
  * The board's one self-assertion. It answers about THIS board only: its own
  * name when the parts on its I2C bus answer where they should, and NULL
- * otherwise. spangap-core calls it at the top of spangapInit(), before any bus
- * is claimed, and halts on a NULL rather than drive someone else's pins.
+ * otherwise. spangap-core calls it from spangapConfirmBoard(), before the first
+ * onStart(), and halts on a NULL rather than drive someone else's pins.
  *
  * flashmon's standalone detector carries a copy renamed
  * `detect_hw_waveshare_p4_43`, compiled only into the ESP32-P4 build of the

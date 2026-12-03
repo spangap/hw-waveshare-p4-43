@@ -15,7 +15,7 @@ idf_component_register(
     SRCS
         "src/waveshare_p4_43.cpp"
         # This board's one self-assertion (detect_hw), called by
-        # spangapInit() before any bus is claimed.
+        # spangapConfirmBoard() from serviceRunStart(), before the first onStart().
         "src/detect.cpp"
         # conditional/<name>/ board code, compiled only when <name> is staged
         # (conditional/spangap-lcd/: the panel's init table), and the generated
